@@ -1,0 +1,129 @@
+/* CONFIGURAÇÕES GERAIS E ACESSIBILIDADE */
+:root {
+    --cor-fundo: #f4f6f9;
+    --cor-texto: #1a1a1a;
+    --cor-primaria: #0056b3;
+    --cor-card: #ffffff;
+    --cor-alerta: #d9534f;
+    --fonte-tamanho: 22px; /* Fonte maior para facilitar a leitura */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    font-size: var(--fonte-tamanho);
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* TOPO DO APLICATIVO */
+header {
+    text-align: center;
+    background-color: var(--cor-primaria);
+    color: white;
+    padding: 30px 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* SEÇÃO DE DICAS (CARDS) */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.dica-card {
+    background-color: var(--cor-card);
+    border-left: 10px solid var(--cor-primaria);
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.dica-card.alerta {
+    border-left-color: var(--cor-alerta);
+}
+
+.dica-card h2 {
+    font-size: 1.5rem;
+    color: #003b7e;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.dica-card.alerta h2 {
+    color: var(--cor-alerta);
+}
+
+.dica-card p {
+    margin-bottom: 15px;
+}
+
+/* LISTAS HIGIENIZADAS E VISÍVEIS */
+.dica-card ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.dica-card li {
+    background: #eef2f7;
+    margin-bottom: 10px;
+    padding: 12px 15px;
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+.dica-card.alerta li {
+    background: #fdf2f2;
+}
+
+/* BOTÃO DE SUPORTE / AÇÃO */
+.botao-ajuda {
+    display: block;
+    width: 100%;
+    text-align: center;
+    background-color: #28a745;
+    color: white;
+    text-decoration: none;
+    font-size: 1.4rem;
+    font-weight: bold;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 30px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: background 0.2s;
+}
+
+.botao-ajuda:hover {
+    background-color: #218838;
+}
+
+/* RODAPÉ */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    font-size: 1rem;
+    color: #666;
+}
